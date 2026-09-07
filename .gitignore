@@ -1,0 +1,28 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local experiment outputs
+stamped_traj_estimate*.txt
+run_time_cost*.txt
+*.bag
+
+# Jupyter
+.ipynb_checkpoints/
